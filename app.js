@@ -57,13 +57,12 @@ function addXP(amount) {
   }
 }
 
-// On utilise "var" et on ne redéclare pas ALL_BADGES qui existe déjà dans data.js
-var CHAPTERS = [];
+let CHAPTERS = [];
 function reloadChapters() {
   const custom = JSON.parse(localStorage.getItem('chroniques-custom-chapters') || '[]');
   CHAPTERS = [...CHAPTERS_NATIVE, ...custom];
   window.CHAPTERS = CHAPTERS;
-  // ALL_BADGES est mis à jour directement sans le mot-clé "let" ou "const"
+  // On utilise window.ALL_BADGES qui a été défini dans data.js
   window.ALL_BADGES = CHAPTERS.map(c => c.reward.badge);
 }
 window.reloadChapters = reloadChapters;
@@ -385,7 +384,6 @@ window.addEventListener('beforeinstallprompt', e => {
   deferredPrompt = e;
   installBtn.hidden = false;
 });
-
 installBtn.addEventListener('click', async () => {
   if (!deferredPrompt) return;
   deferredPrompt.prompt();
