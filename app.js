@@ -1,3 +1,4 @@
+alert("Le moteur du jeu est bien chargé !");
 let state = {
   souffle: 100, eclats: 0, sceaux: [], completed: [],
   xp: 0, level: 1, elan: 0, streak: 0, lastPlayed: null,
