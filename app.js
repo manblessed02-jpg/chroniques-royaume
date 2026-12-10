@@ -62,7 +62,6 @@ function reloadChapters() {
   const custom = JSON.parse(localStorage.getItem('chroniques-custom-chapters') || '[]');
   CHAPTERS = [...CHAPTERS_NATIVE, ...custom];
   window.CHAPTERS = CHAPTERS;
-  // On utilise window.ALL_BADGES qui a été défini dans data.js
   window.ALL_BADGES = CHAPTERS.map(c => c.reward.badge);
 }
 window.reloadChapters = reloadChapters;
@@ -144,6 +143,7 @@ function renderMap() {
 }
 
 function startChapter(id) {
+  stopSpeaking();
   state.currentChapter = id;
   state.currentQuestion = 0;
   state.correctInChapter = 0;
@@ -243,6 +243,7 @@ function updateElanBar() {
 }
 
 function nextQuestion() {
+  stopSpeaking();
   const ch = CHAPTERS.find(c => c.id === state.currentChapter);
   state.currentQuestion++;
   if (state.currentQuestion < ch.questions.length) {
