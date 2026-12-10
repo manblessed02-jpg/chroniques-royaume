@@ -1,4 +1,4 @@
-const CACHE_NAME = 'chroniques-v1';
+const CACHE_NAME = 'chroniques-v99';
 const ASSETS = [
   '/',
   '/index.html',
@@ -8,6 +8,7 @@ const ASSETS = [
   '/i18n.js',
   '/sounds.js',
   '/music.js',
+  '/voice.js',
   '/profiles.js',
   '/editor.js',
   '/manifest.json',
