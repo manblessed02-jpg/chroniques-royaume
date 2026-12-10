@@ -152,7 +152,11 @@ function startChapter(id) {
   document.getElementById('storyScene').textContent = ch.scene;
   document.getElementById('storyTitle').textContent = L(ch.name);
   document.getElementById('storyText').textContent = L(ch.intro);
+  
   SOUNDS.whoosh();
+  // Lance la voix automatiquement pour l'intro
+  speak(L(ch.intro));
+  
   renderChoices({ choices: [{ text: { fr: t('startTrial'), en: t('startTrial') }, correct: true, isStart: true }] }, true);
   showScreen('screen-story');
   updateHUD();
@@ -161,7 +165,11 @@ function startChapter(id) {
 function renderChoices(question, isIntro = false) {
   const container = document.getElementById('choicesContainer');
   container.innerHTML = '';
-  if (!isIntro) document.getElementById('storyText').textContent = L(question.text);
+  if (!isIntro) {
+    document.getElementById('storyText').textContent = L(question.text);
+    // Lance la voix automatiquement pour la question
+    speak(L(question.text));
+  }
   question.choices.forEach(choice => {
     const btn = document.createElement('button');
     btn.className = 'choice-btn';
@@ -193,7 +201,11 @@ function handleChoice(btn, choice, question) {
     addXP(gainXP);
     SOUNDS.correct();
     if (navigator.vibrate) navigator.vibrate([30, 50, 30]);
+    
     showToast(`✦ ${t('correctMsg').replace('{eclats}', gainEclats).replace('{xp}', gainXP)}\n${L(choice.feedback)}`, 'success');
+    // Lit le feedback de bonne réponse
+    readFeedback(true, L(choice.feedback));
+    
     updateElanBar();
 
     const ch = CHAPTERS.find(c => c.id === state.currentChapter);
@@ -207,14 +219,18 @@ function handleChoice(btn, choice, question) {
       }, 500);
     }
     saveState();
-    setTimeout(nextQuestion, 2800);
+    setTimeout(nextQuestion, 4000); // Laisse plus de temps pour écouter
   } else {
     btn.classList.add('wrong');
     state.elan = 0;
     state.souffle = Math.max(0, state.souffle - 8);
     SOUNDS.wrong();
     if (navigator.vibrate) navigator.vibrate([40]);
+    
     showToast(L(choice.feedback), 'error');
+    // Lit le feedback de mauvaise réponse
+    readFeedback(false, L(choice.feedback));
+    
     updateElanBar();
     setTimeout(() => {
       allBtns.forEach(b => {
@@ -231,7 +247,7 @@ function handleChoice(btn, choice, question) {
       }, 1400);
     }
     saveState();
-    setTimeout(nextQuestion, 3200);
+    setTimeout(nextQuestion, 4000); // Laisse plus de temps
   }
 }
 
@@ -268,6 +284,10 @@ function finishChapter(ch) {
   document.getElementById('resultIcon').textContent = ch.reward.badge.emoji;
   document.getElementById('resultTitle').textContent = wasCompleted ? t('chapterRevisited') : t('chapterDone');
   document.getElementById('resultText').textContent = L(ch.reward.encouragement);
+  
+  // Lit le message de fin
+  speak(L(ch.reward.encouragement));
+  
   document.getElementById('resultRewards').innerHTML = `
     <div class="reward-item"><span class="reward-value">+${gainEclats} ✦</span><span class="reward-label">${t('sparksLabel')}</span></div>
     <div class="reward-item"><span class="reward-value">+${50 + perfectBonus}</span><span class="reward-label">${t('xpLabel')}</span></div>
