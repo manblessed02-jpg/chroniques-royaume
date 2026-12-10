@@ -1,28 +1,31 @@
 let synth = window.speechSynthesis;
-let currentUtterance = null;
 
 function speak(text) {
   if (!synth) return;
   synth.cancel(); // Coupe la voix précédente
-  currentUtterance = new SpeechSynthesisUtterance(text);
-  currentUtterance.lang = CURRENT_LANG === 'fr' ? 'fr-FR' : 'en-US';
-  currentUtterance.rate = 0.9; // Parle un peu plus lentement
-  currentUtterance.pitch = 0.8; // Voix un peu plus grave/mystérieuse
-  synth.speak(currentUtterance);
+  let utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = CURRENT_LANG === 'fr' ? 'fr-FR' : 'en-US';
+  utterance.rate = 0.95; // Vitesse naturelle
+  utterance.pitch = 1; // Voix normale
+  synth.speak(utterance);
 }
 
 function stopSpeaking() {
   if (synth) synth.cancel();
 }
 
-function toggleVoice() {
-  const btn = document.getElementById('voiceBtn');
-  if (synth.speaking) {
-    stopSpeaking();
-    if (btn) btn.textContent = '🔊 Écouter';
-  } else {
-    const textToRead = document.getElementById('storyText').innerText;
-    speak(textToRead);
-    if (btn) btn.textContent = '⏹️ Arrêter';
+// Fonction pour lire la question et les choix
+function readQuestion() {
+  const text = document.getElementById('storyText').innerText;
+  const choices = Array.from(document.querySelectorAll('.choice-btn')).map((b, i) => `Choix ${i+1} : ${b.innerText}`).join('. ');
+  speak(`${text}. ${choices}`);
+}
+
+// Fonction pour lire le feedback (bonne ou mauvaise réponse)
+function readFeedback(isCorrect, text) {
+  let prefix = isCorrect ? "Félicitations ! " : "Courage ! ";
+  if (CURRENT_LANG === 'en') {
+    prefix = isCorrect ? "Congratulations! " : "Be brave! ";
   }
+  speak(`${prefix} ${text}`);
 }
