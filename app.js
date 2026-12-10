@@ -1,4 +1,3 @@
-alert("Le moteur du jeu est bien chargé !");
 let state = {
   souffle: 100, eclats: 0, sceaux: [], completed: [],
   xp: 0, level: 1, elan: 0, streak: 0, lastPlayed: null,
@@ -58,14 +57,14 @@ function addXP(amount) {
   }
 }
 
-let CHAPTERS = [];
-let ALL_BADGES = [];
+// On utilise "var" et on ne redéclare pas ALL_BADGES qui existe déjà dans data.js
+var CHAPTERS = [];
 function reloadChapters() {
   const custom = JSON.parse(localStorage.getItem('chroniques-custom-chapters') || '[]');
   CHAPTERS = [...CHAPTERS_NATIVE, ...custom];
-  ALL_BADGES = CHAPTERS.map(c => c.reward.badge);
   window.CHAPTERS = CHAPTERS;
-  window.ALL_BADGES = ALL_BADGES;
+  // ALL_BADGES est mis à jour directement sans le mot-clé "let" ou "const"
+  window.ALL_BADGES = CHAPTERS.map(c => c.reward.badge);
 }
 window.reloadChapters = reloadChapters;
 
@@ -281,7 +280,7 @@ function finishChapter(ch) {
 function renderBadges() {
   const list = document.getElementById('badgesList');
   list.innerHTML = '';
-  ALL_BADGES.forEach(b => {
+  window.ALL_BADGES.forEach(b => {
     const earned = state.sceaux.some(s => s.id === b.id);
     const card = document.createElement('div');
     card.className = `badge-card ${earned ? 'earned' : 'locked'}`;
@@ -386,6 +385,7 @@ window.addEventListener('beforeinstallprompt', e => {
   deferredPrompt = e;
   installBtn.hidden = false;
 });
+
 installBtn.addEventListener('click', async () => {
   if (!deferredPrompt) return;
   deferredPrompt.prompt();
