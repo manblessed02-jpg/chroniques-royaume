@@ -256,4 +256,217 @@ const CHAPTERS_NATIVE = [
         choices: [
           { text: { fr: "La colère contre ceux qui m'ont dénoncé.", en: "Anger at those who denounced me." }, correct: false, feedback: { fr: "La colère brûle et ne réchauffe pas.", en: "Anger burns without warming." } },
           { text: { fr: "La présence de Quelqu'un qui n'est pas visible.", en: "The presence of Someone unseen." }, correct: true, feedback: { fr: "✨ La foi est la certitude des choses qu'on ne voit pas.", en: "✨ Faith is the assurance of things not seen." } },
-          { text: { fr: "Le regret de ne pas avoir fui.", en: "Regret for not fleeing." }, correct: false, feedback: { fr: "Les
+          { text: { fr: "Le regret de ne pas avoir fui.", en: "Regret for not fleeing." }, correct: false, feedback: { fr: "Les regrets ne ferment pas la gueule des lions.", en: "Regrets do not shut the lions' mouths." } }
+        ],
+        verse: { fr: "Mon Dieu a envoyé son ange et a fermé la gueule des lions.", en: "My God sent his angel and shut the mouths of the lions." }
+      },
+      {
+        text: { fr: "L'aube se lève. Que découvres-tu ?", en: "Dawn breaks. What do you discover?" },
+        choices: [
+          { text: { fr: "Que tu as rêvé toute cette nuit.", en: "That you dreamed the whole night." }, correct: false, feedback: { fr: "La réalité dépasse parfois le rêve...", en: "Reality sometimes surpasses dreams..." } },
+          { text: { fr: "Que tu es vivant, intact, protégé.", en: "That you are alive, intact, protected." }, correct: true, feedback: { fr: "✨ Ceux qui mettent leur confiance en plus grand qu'eux ne sont jamais seuls.", en: "✨ Those who put their trust in something greater are never alone." } },
+          { text: { fr: "Qu'il faut se venger de tes accusateurs.", en: "That you must take revenge on your accusers." }, correct: false, feedback: { fr: "La vengeance n'est jamais la sortie d'une fosse.", en: "Vengeance is never the way out of a pit." } }
+        ],
+        verse: { fr: "Aucune blessure ne fut trouvée sur lui, parce qu'il avait eu confiance en son Dieu.", en: "No wound was found on him, because he had trusted in his God." }
+      }
+    ],
+    reward: { gems: 55, badge: { id: 'confiance', emoji: '🌙', name: { fr: 'Sceau de la Confiance', en: 'Seal of Trust' } }, encouragement: { fr: "Ce que tu fais dans le secret forge ce que tu deviens dans l'épreuve.", en: "What you do in secret shapes who you become in trial." } }
+  },
+  {
+    id: 'ruth', emoji: '🌾', scene: '🌾',
+    name: { fr: 'Celle qui Reste', en: 'The One Who Stays' },
+    desc: { fr: 'Choisir la fidélité quand tout pousse à partir...', en: 'Choosing faithfulness when everything urges you to leave...' },
+    intro: {
+      fr: "Ton mari est mort. Tu es étrangère dans un pays qui n'est pas le tien. Ta belle-mère, âgée, décide de rentrer chez elle, seule. Elle te dit de retourner dans ta famille, de refaire ta vie. Mais quelque chose te retient...",
+      en: "Your husband is dead. You are a foreigner in a land not your own. Your elderly mother-in-law decides to return home, alone. She tells you to go back to your family, to rebuild your life. But something holds you back..."
+    },
+    questions: [
+      {
+        text: { fr: "Tu dois choisir : partir ou rester. Que choisis-tu ?", en: "You must choose: leave or stay. What do you choose?" },
+        choices: [
+          { text: { fr: "Partir, refaire ma vie ailleurs.", en: "Leave, rebuild my life elsewhere." }, correct: false, feedback: { fr: "C'est compréhensible... mais quelque chose te retient, non ?", en: "That's understandable... but something holds you, doesn't it?" } },
+          { text: { fr: "Rester, accompagner celle qui n'a plus personne.", en: "Stay, accompany the one who has no one left." }, correct: true, feedback: { fr: "✨ Ce choix coûtera, mais il deviendra une bénédiction pour des générations.", en: "✨ This choice will cost, but it will become a blessing for generations." } },
+          { text: { fr: "Attendre qu'elle insiste encore.", en: "Wait for her to insist again." }, correct: false, feedback: { fr: "L'amour ne calcule pas, il se donne.", en: "Love does not calculate, it gives itself." } }
+        ],
+        verse: { fr: "Où tu iras j'irai, où tu demeureras je demeurerai ; ton peuple sera mon peuple, et ton Dieu sera mon Dieu.", en: "Where you go I will go, where you stay I will stay; your people will be my people, and your God my God." }
+      },
+      {
+        text: { fr: "Dans les champs, tu ramasses les restes de la récolte. Quelle attitude adoptes-tu ?", en: "In the fields, you gather leftover grain. What attitude do you take?" },
+        choices: [
+          { text: { fr: "Je me plains de ma situation.", en: "I complain about my situation." }, correct: false, feedback: { fr: "La gratitude attire des portes que la plainte ferme.", en: "Gratitude attracts doors that complaining closes." } },
+          { text: { fr: "Je travaille avec humilité et courage.", en: "I work with humility and courage." }, correct: true, feedback: { fr: "✨ Le travail humble est toujours remarqué par ceux qui savent voir.", en: "✨ Humble work is always noticed by those who know how to see." } },
+          { text: { fr: "J'attends qu'on m'apporte à manger.", en: "I wait for someone to bring me food." }, correct: false, feedback: { fr: "L'attente passive ne nourrit personne.", en: "Passive waiting feeds no one." } }
+        ],
+        verse: { fr: "Ruth la Moabite dit à Naomi : Laisse-moi aller aux champs glaner des épis.", en: "Ruth the Moabite said to Naomi: Let me go to the fields and glean the grain." }
+      },
+      {
+        text: { fr: "Un homme riche du village te remarque et te protège. Que comprends-tu ?", en: "A rich man from the village notices you and protects you. What do you understand?" },
+        choices: [
+          { text: { fr: "Que c'est un hasard.", en: "That it is chance." }, correct: false, feedback: { fr: "Les « hasards » n'arrivent pas par hasard...", en: "'Coincidences' don't happen by coincidence..." } },
+          { text: { fr: "Que ma fidélité est en train de devenir une bénédiction.", en: "That my faithfulness is becoming a blessing." }, correct: true, feedback: { fr: "✨ Rien de ce que tu sèmes dans l'humilité n'est perdu.", en: "✨ Nothing you sow in humility is ever lost." } },
+          { text: { fr: "Que j'ai enfin de la chance.", en: "That I finally have luck." }, correct: false, feedback: { fr: "Ce n'est pas la chance qui t'a menée jusqu'ici.", en: "It wasn't luck that brought you here." } }
+        ],
+        verse: { fr: "Boaz dit à Ruth : Que l'Éternel te rende ce que tu as fait, et que ta récompense soit entière.", en: "Boaz said to Ruth: May the Lord repay you for what you have done, and may your reward be full." }
+      }
+    ],
+    reward: { gems: 45, badge: { id: 'fidelite', emoji: '🌾', name: { fr: 'Sceau de la Fidélité', en: 'Seal of Faithfulness' } }, encouragement: { fr: "Les plus grandes histoires commencent par un simple « je reste ».", en: "The greatest stories begin with a simple 'I stay'." } }
+  },
+  {
+    id: 'esther', emoji: '👑', scene: '👑',
+    name: { fr: 'La Reine Silencieuse', en: 'The Silent Queen' },
+    desc: { fr: 'Quand ta voix peut sauver un peuple entier...', en: 'When your voice can save an entire people...' },
+    intro: {
+      fr: "Tu es reine. Mais un décret terrible a été signé : ton peuple sera exterminé. Personne ne sait que tu es de ce peuple. Entrer chez le roi sans être invitée, c'est risquer ta vie. Le moment est venu de choisir...",
+      en: "You are queen. But a terrible decree has been signed: your people will be exterminated. No one knows you belong to this people. Entering the king's presence uninvited means risking your life. The moment has come to choose..."
+    },
+    questions: [
+      {
+        text: { fr: "Tu apprends la sentence de mort. Que fais-tu ?", en: "You learn of the death sentence. What do you do?" },
+        choices: [
+          { text: { fr: "Je me tais pour me protéger.", en: "I stay silent to protect myself." }, correct: false, feedback: { fr: "Le silence protège parfois le corps, mais blesse l'âme.", en: "Silence sometimes protects the body but wounds the soul." } },
+          { text: { fr: "Je cherche comment agir, même si cela me coûte.", en: "I look for how to act, even if it costs me." }, correct: true, feedback: { fr: "✨ Le courage n'est pas l'absence de risque, c'est choisir d'agir malgré lui.", en: "✨ Courage is not the absence of risk, it's choosing to act despite it." } },
+          { text: { fr: "J'attends un miracle sans rien faire.", en: "I wait for a miracle without doing anything." }, correct: false, feedback: { fr: "Les miracles aiment les mains ouvertes et les pas qui avancent.", en: "Miracles love open hands and moving feet." } }
+        ],
+        verse: { fr: "Qui sait si ce n'est pas pour un temps comme celui-ci que tu es parvenue à la royauté ?", en: "Who knows if it is not for such a time as this that you have come to royalty?" }
+      },
+      {
+        text: { fr: "Tu dois approcher le roi. Comment te prépares-tu ?", en: "You must approach the king. How do you prepare?" },
+        choices: [
+          { text: { fr: "En cherchant des appuis chez les puissants.", en: "By seeking support among the powerful." }, correct: false, feedback: { fr: "Les appuis humains ne suffisent jamais pour l'impossible.", en: "Human support is never enough for the impossible." } },
+          { text: { fr: "En jeûnant et en priant, entourée des miens.", en: "By fasting and praying, surrounded by my people." }, correct: true, feedback: { fr: "✨ La préparation spirituelle est l'armure invisible du courage.", en: "✨ Spiritual preparation is the invisible armor of courage." } },
+          { text: { fr: "En y allant immédiatement, sans préparation.", en: "By going immediately, without preparation." }, correct: false, feedback: { fr: "L'impulsion n'est pas toujours l'Esprit.", en: "Impulse is not always the Spirit." } }
+        ],
+        verse: { fr: "Va, assemble tous les Juifs, et jeûnez pour moi ; puis j'entrerai chez le roi.", en: "Go, gather all the Jews, and fast for me; then I will go to the king." }
+      },
+      {
+        text: { fr: "Le roi tend son sceptre vers toi : tu es accueillie. Que comprends-tu ?", en: "The king extends his scepter toward you: you are welcomed. What do you understand?" },
+        choices: [
+          { text: { fr: "Que j'ai eu de la chance ce jour-là.", en: "That I was lucky that day." }, correct: false, feedback: { fr: "Ce jour-là, tu étais prête. Ce n'est pas de la chance.", en: "That day, you were ready. That's not luck." } },
+          { text: { fr: "Que le courage a ouvert une porte que la peur fermait.", en: "That courage opened a door that fear had closed." }, correct: true, feedback: { fr: "✨ Ton peuple sera sauvé, et ton nom restera.", en: "✨ Your people will be saved, and your name will remain." } },
+          { text: { fr: "Que je dois tout de suite demander une faveur.", en: "That I must immediately ask for a favor." }, correct: false, feedback: { fr: "L'humilité et la patience marchent mieux ensemble.", en: "Humility and patience walk better together." } }
+        ],
+        verse: { fr: "Si j'ai trouvé grâce à tes yeux, ô roi, accorde-moi la vie de mon peuple.", en: "If I have found favor in your eyes, O king, grant me the life of my people." }
+      }
+    ],
+    reward: { gems: 55, badge: { id: 'courage-esther', emoji: '👑', name: { fr: 'Sceau de la Reine', en: 'Seal of the Queen' } }, encouragement: { fr: "Tu n'es peut-être pas là pour toi. Tu es peut-être là pour un temps comme celui-ci.", en: "You may not be here for yourself. You may be here for such a time as this." } }
+  },
+  {
+    id: 'jonas', emoji: '🐟', scene: '🌊',
+    name: { fr: 'Trois Jours de Nuit', en: 'Three Days of Night' },
+    desc: { fr: "Au plus profond du silence, une voix t'attend...", en: 'Deep in silence, a voice awaits you...' },
+    intro: {
+      fr: "Tu as fui. On t'a demandé d'annoncer un message difficile, et tu as pris le bateau dans la direction opposée. Une tempête a tout emporté. Maintenant tu es dans le ventre d'un grand poisson, dans le noir, dans le silence. Trois jours. Trois nuits...",
+      en: "You ran. You were asked to deliver a difficult message, and you took a boat in the opposite direction. A storm swept everything away. Now you are in the belly of a great fish, in the dark, in silence. Three days. Three nights..."
+    },
+    questions: [
+      {
+        text: { fr: "Dans l'obscurité totale, que fais-tu ?", en: "In total darkness, what do you do?" },
+        choices: [
+          { text: { fr: "Je me perds dans le désespoir.", en: "I get lost in despair." }, correct: false, feedback: { fr: "Même les abîmes ont un toit, et au-dessus une main.", en: "Even the depths have a ceiling, and above it, a hand." } },
+          { text: { fr: "Je me tourne vers l'intérieur et j'écoute.", en: "I turn inward and listen." }, correct: true, feedback: { fr: "✨ Le silence tombe pour que quelque chose de plus profond remonte.", en: "✨ Silence falls so that something deeper rises." } },
+          { text: { fr: "Je crie contre ma situation.", en: "I scream against my situation." }, correct: false, feedback: { fr: "Crier n'a jamais ouvert la sortie, mais se retourner, oui.", en: "Screaming never opened the exit, but turning around, yes." } }
+        ],
+        verse: { fr: "Du sein de la détresse, j'ai crié vers l'Éternel, et il m'a exaucé.", en: "From the depths of distress I cried to the Lord, and he answered me." }
+      },
+      {
+        text: { fr: "Le poisson te rejette sur la plage. Que dis-tu ?", en: "The fish spits you onto the shore. What do you say?" },
+        choices: [
+          { text: { fr: "« Je mérite ce qui m'arrive ».", en: "'I deserve what happened to me.'" }, correct: false, feedback: { fr: "La grâce ne s'arrête pas à la punition ; elle te remet debout.", en: "Grace does not stop at punishment; it sets you on your feet." } },
+          { text: { fr: "« Me voici, je repars, quelle est la prochaine étape ? »", en: "'Here I am, I start again, what's the next step?'" }, correct: true, feedback: { fr: "✨ La sortie d'une nuit, c'est d'accepter de marcher à nouveau.", en: "✨ The way out of a night is to accept walking again." } },
+          { text: { fr: "« Promets-moi de ne plus jamais me demander ça ».", en: "'Promise never to ask me that again.'" }, correct: false, feedback: { fr: "On ne négocie pas l'appel, on l'accueille.", en: "You don't negotiate the call, you welcome it." } }
+        ],
+        verse: { fr: "L'Éternel parla au poisson, qui vomit Jonas sur la terre ferme.", en: "The Lord spoke to the fish, and it vomited Jonah onto dry land." }
+      },
+      {
+        text: { fr: "Tu annonces enfin le message. La ville entière change. Que retiens-tu ?", en: "You finally deliver the message. The whole city changes. What do you take away?" },
+        choices: [
+          { text: { fr: "Que les gens sont plus ouverts que je pensais.", en: "That people are more open than I thought." }, correct: true, feedback: { fr: "✨ Ce que tu craignais est souvent la porte d'un miracle.", en: "✨ What you feared is often the door of a miracle." } },
+          { text: { fr: "Que j'avais raison de ne pas vouloir y aller.", en: "That I was right not to want to go." }, correct: false, feedback: { fr: "Ta fuite a coûté trois jours de nuit... pour rien.", en: "Your flight cost three days of night... for nothing." } },
+          { text: { fr: "Rien, c'était une perte de temps.", en: "Nothing, it was a waste of time." }, correct: false, feedback: { fr: "Regarde : une ville entière respire. Ce n'est pas rien.", en: "Look: an entire city breathes. That is not nothing." } }
+        ],
+        verse: { fr: "Les gens de Ninive crurent en Dieu, et Dieu se repentit du mal qu'il avait résolu de leur faire.", en: "The people of Nineveh believed God, and God relented from the disaster he had planned." }
+      }
+    ],
+    reward: { gems: 50, badge: { id: 'secondes-chances', emoji: '🐟', name: { fr: 'Sceau de la Seconde Chance', en: 'Seal of Second Chances' } }, encouragement: { fr: "Tu ne sortiras pas de cette nuit le même. Les profondeurs enseignent ce que les sommets ignorent.", en: "You won't come out of this night the same. The depths teach what the heights ignore." } }
+  },
+  {
+    id: 'noel', emoji: '🕯️', scene: '✨',
+    name: { fr: "L'Enfant dans la Paille", en: 'The Child in the Straw' },
+    desc: { fr: "Une nuit de lumière dans la plus simple des écuries...", en: 'A night of light in the simplest of stables...' },
+    intro: {
+      fr: "Tu es berger, dans les collines, la nuit. Soudain une lumière immense t'enveloppe. Une voix dit : « N'ayez pas peur ». Un sauveur est né, tout près, dans une étable. Toi, le plus petit des bergers, tu es invité le premier à venir voir...",
+      en: "You are a shepherd, in the hills, at night. Suddenly an immense light surrounds you. A voice says: 'Do not be afraid.' A savior is born, nearby, in a stable. You, the youngest of shepherds, are invited first to come and see..."
+    },
+    questions: [
+      {
+        text: { fr: "La lumière t'enveloppe. Quelle est ta première réaction ?", en: "The light surrounds you. What is your first reaction?" },
+        choices: [
+          { text: { fr: "Je me cache, effrayé.", en: "I hide, afraid." }, correct: false, feedback: { fr: "« N'ayez pas peur » — ces mots sont toujours les premiers.", en: "'Do not be afraid' — these words are always first." } },
+          { text: { fr: "Je m'ouvre, tremblant mais présent.", en: "I open up, trembling but present." }, correct: true, feedback: { fr: "✨ La lumière ne demande pas d'être fort, seulement d'être là.", en: "✨ The light doesn't ask you to be strong, only to be present." } },
+          { text: { fr: "Je me demande si c'est un rêve.", en: "I wonder if it's a dream." }, correct: false, feedback: { fr: "Les plus grandes réalités ressemblent à des rêves.", en: "The greatest realities feel like dreams." } }
+        ],
+        verse: { fr: "L'ange leur dit : Ne craignez point, car je vous annonce une grande joie.", en: "The angel said to them: Do not be afraid, for I bring you good news of great joy." }
+      },
+      {
+        text: { fr: "On te dit qu'un sauveur est né dans une étable. Tu y vas. Que vois-tu ?", en: "You are told a savior is born in a stable. You go. What do you see?" },
+        choices: [
+          { text: { fr: "Un palais, des gardes, une couronne.", en: "A palace, guards, a crown." }, correct: false, feedback: { fr: "Ce n'est pas là que la lumière a choisi de naître.", en: "That is not where the light chose to be born." } },
+          { text: { fr: "Un bébé dans la paille, entouré de ses parents.", en: "A baby in the straw, surrounded by his parents." }, correct: true, feedback: { fr: "✨ La plus grande grandeur s'est faite toute petite, pour venir tout près de toi.", en: "✨ The greatest greatness became very small, to come very close to you." } },
+          { text: { fr: "Rien d'extraordinaire, juste un bébé.", en: "Nothing extraordinary, just a baby." }, correct: false, feedback: { fr: "Regarde mieux : ce bébé, c'est la lumière qui t'a appelé.", en: "Look closer: this baby is the light that called you." } }
+        ],
+        verse: { fr: "Elle enfanta son fils premier-né, l'emmaillota et le coucha dans une crèche.", en: "She gave birth to her firstborn son, wrapped him in cloths and laid him in a manger." }
+      },
+      {
+        text: { fr: "Tu repars vers tes troupeaux. Qu'est-ce qui a changé ?", en: "You return to your flocks. What has changed?" },
+        choices: [
+          { text: { fr: "Rien, c'était juste une belle nuit.", en: "Nothing, it was just a beautiful night." }, correct: false, feedback: { fr: "Une nuit pareille ne te laisse jamais pareil.", en: "Such a night never leaves you the same." } },
+          { text: { fr: "Tout, mais personne ne le voit encore sur mon visage.", en: "Everything, but no one can see it on my face yet." }, correct: true, feedback: { fr: "✨ La lumière ne se crie pas toujours, elle se porte.", en: "✨ Light is not always shouted, it is carried." } },
+          { text: { fr: "Je veux tout raconter à tout le monde.", en: "I want to tell everyone everything." }, correct: false, feedback: { fr: "Raconter, oui — mais d'abord, il faut avoir vu. Tu as vu. Vas-y.", en: "Telling, yes — but first you must have seen. You have seen. Go." } }
+        ],
+        verse: { fr: "Les bergers s'en retournèrent, glorifiant et louant Dieu pour tout ce qu'ils avaient vu et entendu.", en: "The shepherds returned, glorifying and praising God for all they had seen and heard." }
+      }
+    ],
+    reward: { gems: 60, badge: { id: 'lumiere', emoji: '✨', name: { fr: 'Sceau de la Lumière', en: 'Seal of Light' } }, encouragement: { fr: "La lumière n'est pas venue dans un palais, elle est venue près de toi.", en: "Light did not come to a palace, it came close to you." } }
+  },
+  {
+    id: 'samaritain', emoji: '🤝', scene: '🕯️',
+    name: { fr: "L'Homme au Bord du Chemin", en: 'The Man on the Roadside' },
+    desc: { fr: 'Deux passent. Toi, que feras-tu ?', en: 'Two pass by. What will you do?' },
+    intro: {
+      fr: "Tu marches sur un chemin de montagne. Un homme est étendu au bord, battu, à demi-mort. Un prêtre est passé, puis un autre serviteur du Temple : ils ont changé de côté et ont continué. Maintenant c'est ton tour. Et toi, tu es de ceux qu'on évite...",
+      en: "You walk on a mountain road. A man lies at the edge, beaten, half dead. A priest passed by, then another servant of the Temple: they crossed to the other side and went on. Now it's your turn. And you are one of those whom people avoid..."
+    },
+    questions: [
+      {
+        text: { fr: "Tu vois l'homme blessé. Que fais-tu ?", en: "You see the wounded man. What do you do?" },
+        choices: [
+          { text: { fr: "Je change de côté, comme les autres.", en: "I cross to the other side, like the others." }, correct: false, feedback: { fr: "Passer de l'autre côté, c'est déjà choisir.", en: "Crossing over is already choosing." } },
+          { text: { fr: "Je m'approche, je regarde, je m'arrête.", en: "I approach, I look, I stop." }, correct: true, feedback: { fr: "✨ S'approcher est le premier geste qui sauve.", en: "✨ Approaching is the first gesture that saves." } },
+          { text: { fr: "J'appelle quelqu'un d'autre.", en: "I call someone else." }, correct: false, feedback: { fr: "Parfois tu es justement la personne que le blessé attendait.", en: "Sometimes you are precisely the person the wounded one was waiting for." } }
+        ],
+        verse: { fr: "Un Samaritain, qui était en voyage, arriva près de lui ; et, le voyant, il fut touché de compassion.", en: "A Samaritan, on his journey, came near him; and when he saw him, he was moved with compassion." }
+      },
+      {
+        text: { fr: "Aider coûte du temps, de l'argent, du risque. Que décides-tu ?", en: "Helping costs time, money, risk. What do you decide?" },
+        choices: [
+          { text: { fr: "Je donne une pièce et je continue.", en: "I give a coin and move on." }, correct: false, feedback: { fr: "Une pièce soulage la conscience, pas la blessure.", en: "A coin soothes the conscience, not the wound." } },
+          { text: { fr: "Je bande ses plaies, je le porte, je paie pour lui.", en: "I bandage his wounds, carry him, pay for him." }, correct: true, feedback: { fr: "✨ La compassion vraie ne calcule pas ce qu'elle donne.", en: "✨ True compassion does not calculate what it gives." } },
+          { text: { fr: "Je note son nom et je repars.", en: "I note his name and leave." }, correct: false, feedback: { fr: "La bonté qui attend n'est plus vraiment la bonté.", en: "Kindness that waits is no longer really kindness." } }
+        ],
+        verse: { fr: "Il s'approcha, banda ses plaies, versa de l'huile et du vin, le chargea sur sa propre monture.", en: "He went to him, bandaged his wounds, poured oil and wine, and set him on his own animal." }
+      },
+      {
+        text: { fr: "À l'auberge, tu laisses de l'argent pour qu'on prenne soin de lui. Que comprends-tu ?", en: "At the inn, you leave money so he will be cared for. What do you understand?" },
+        choices: [
+          { text: { fr: "Que j'ai bien fait mon devoir.", en: "That I did my duty well." }, correct: false, feedback: { fr: "Ce n'est pas un devoir, c'est un amour.", en: "It's not a duty, it's a love." } },
+          { text: { fr: "Que la bonté va plus loin que le premier geste.", en: "That kindness goes further than the first gesture." }, correct: true, feedback: { fr: "✨ Aimer, c'est rester fidèle jusqu'au bout du chemin.", en: "✨ To love is to stay faithful to the end of the path." } },
+          { text: { fr: "Que je dois raconter ce que j'ai fait.", en: "That I should tell others what I did." }, correct: false, feedback: { fr: "La bonté discrète a un écho bien plus grand.", en: "Discreet kindness has a much greater echo." } }
+        ],
+        verse: { fr: "Le lendemain, il tira deux deniers, les donna à l'hôte et dit : Prends soin de lui.", en: "The next day he took out two denarii, gave them to the innkeeper and said: Take care of him." }
+      }
+    ],
+    reward: { gems: 60, badge: { id: 'compassion', emoji: '🤝', name: { fr: 'Sceau de la Compassion', en: 'Seal of Compassion' } }, encouragement: { fr: "Le prochain n'est pas celui qui passe, c'est celui qui s'arrête.", en: "The neighbor is not the one who passes by, but the one who stops." } }
+  }
+];
+
+var ALL_BADGES = CHAPTERS_NATIVE.map(c => c.reward.badge);
