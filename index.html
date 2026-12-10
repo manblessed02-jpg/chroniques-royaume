@@ -1,11 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <script>
-    window.onerror = function(msg, url, line) {
-      alert("⚠️ ERREUR : " + msg + "\nFichier : " + url.split('/').pop() + "\nLigne : " + line);
-    };
-  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#0d1626">
@@ -66,9 +61,7 @@
       </div>
     </div>
 
-    <!-- BOUTON JOUER AVEC LE TEST D'ALERTE -->
-    <button class="btn-mega" id="startBtn" onclick="alert('Le HTML marche ! Si vous voyez ceci, le problème vient du JavaScript.');" data-i18n="play">▶ JOUER</button>
-    
+    <button class="btn-mega" id="startBtn" data-i18n="play">▶ JOUER</button>
     <button class="btn-glass" id="badgesBtn" data-i18n="myBadges">🏅 Mes Sceaux</button>
     <button class="btn-glass" id="shareBtn" data-i18n="share">✦ Partager ma carte</button>
     <button class="btn-glass" id="profilesBtn" data-i18n="companions">👥 Compagnons</button>
